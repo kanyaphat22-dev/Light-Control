@@ -1,0 +1,49 @@
+name: myproject
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+  # 🧩 UI และฟอนต์
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.3.0
+
+  # 🧩 จัดการค่า local storage (session/token)
+  shared_preferences: ^2.5.3
+
+  # 🧩 สำหรับเรียก API เช่น logout.php
+  http: ^1.2.0
+  flutter_local_notifications: ^17.1.2
+  permission_handler: ^11.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4  # ✅ ย้ายมาไว้ใน dev_dependencies
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.png
+    - assets/email.png
+    - assets/lock.png
+    - assets/engineer.png
+    
+    
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "image/logo.png"
